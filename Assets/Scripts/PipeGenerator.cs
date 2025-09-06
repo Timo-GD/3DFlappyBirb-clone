@@ -13,6 +13,6 @@ public class PipeGenerator : MonoBehaviour
     }
     public void GeneratePipe()
     {
-        GameObject pipeInstance = Instantiate(_pipes, new Vector3(transform.position.x, Random.Range(-2.9f, 0.6f), transform.position.z), transform.rotation);
+        GameObject pipeInstance = Instantiate(_pipes, new Vector3(transform.position.x, Random.Range(-2.9f, 0.6f), transform.position.z), transform.localRotation);
     }
 }

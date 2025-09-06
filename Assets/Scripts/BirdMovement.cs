@@ -1,4 +1,7 @@
 using UnityEngine;
+using UnityEngine.Animations;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class BirdMovement : MonoBehaviour
@@ -34,5 +37,18 @@ public class BirdMovement : MonoBehaviour
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         else
             _rb.linearVelocity = Vector3.up * _jumpForce;
+    }
+
+    private void OnMove(InputValue value)
+    {
+        Vector2 MoveVector = value.Get<Vector2>();
+        Vector3 position = transform.localPosition;
+        if (MoveVector.x == -1 && transform.localPosition.z < 3)
+            position.z += 3;
+        else if (MoveVector.x == 1 && transform.localPosition.z > -3)
+            position.z -= 3;
+        else if (MoveVector.y == 1)
+            OnJump();
+        transform.localPosition = position;
     }
 }

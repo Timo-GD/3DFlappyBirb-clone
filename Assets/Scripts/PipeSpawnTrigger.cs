@@ -2,13 +2,14 @@ using UnityEngine;
 
 public class PipeTrigger : MonoBehaviour
 {
+    [SerializeField] private PipeGenerator _pipeGenerator;
     private bool _isTriggerd;
     private void OnTriggerEnter(Collider other)
     {
         if (!other.CompareTag("Pipes"))
             return;
         if (!_isTriggerd)
-            PipeGenerator.Instance.GeneratePipe();
+            _pipeGenerator.GeneratePipe();
         // BirdScore.Instance.UpdateScore();
         _isTriggerd = true;   
     }
