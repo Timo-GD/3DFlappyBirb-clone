@@ -9,10 +9,12 @@ public class PipeGenerator : MonoBehaviour
     private void Start()
     {
         _instance = this;
-        GeneratePipe();
+        GeneratePipe(3);
     }
-    public void GeneratePipe()
+    public void GeneratePipe(int amount)
     {
-        GameObject pipeInstance = Instantiate(_pipes, new Vector3(transform.position.x, Random.Range(-2.9f, 0.6f), transform.position.z), transform.localRotation);
+        GameObject pipeInstance;
+        for (int i = 0; i < amount; i++)
+            pipeInstance = Instantiate(_pipes, new Vector3(Random.Range(transform.position.x, transform.position.x + 5) + 10 * i, Random.Range(-2.9f, 0.6f), transform.position.z), transform.localRotation);
     }
 }
