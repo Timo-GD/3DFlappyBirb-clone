@@ -5,10 +5,6 @@ public class PipeTrigger : MonoBehaviour
 {
     [SerializeField] private PipeGenerator _pipeGenerator;
     private bool _isTriggerd;
-    private void Start()
-    {
-        StartCoroutine(WaitTime(13));
-    }
     private void OnTriggerEnter(Collider other)
     {
         if (!other.CompareTag("Pipes"))
@@ -23,12 +19,5 @@ public class PipeTrigger : MonoBehaviour
     {
         if (_isTriggerd)
             _isTriggerd = false;
-    }
-
-    IEnumerator WaitTime(int time)
-    {
-        gameObject.GetComponent<BoxCollider>().enabled = false;
-        yield return new WaitForSeconds(time);
-        gameObject.GetComponent<BoxCollider>().enabled = true;
     }
 }
