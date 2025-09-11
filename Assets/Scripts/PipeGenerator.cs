@@ -22,6 +22,6 @@ public class PipeGenerator : MonoBehaviour
     {
         GameObject pipeInstance;
         for (int i = 0; i < amount; i++)
-            pipeInstance = Instantiate(_pipes, new Vector3(Random.Range(transform.position.x, transform.position.x + 5) + 10 * i, Random.Range(-2.9f, 0.6f), transform.position.z), transform.localRotation);
+            pipeInstance = Instantiate(_pipes, new Vector3(Random.Range(transform.position.x, transform.position.x + 5) + 10 * i, Random.Range(-2.9f, 0f), transform.position.z), transform.localRotation);
     }
 }
