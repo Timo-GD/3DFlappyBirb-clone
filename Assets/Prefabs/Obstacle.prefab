@@ -92,7 +92,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 70663231245960011, guid: 48b3261663e361c4ba71bd7918d6b5a3, type: 3}
       propertyPath: m_TagString
-      value: Untagged
+      value: Pipes
       objectReference: {fileID: 0}
     - target: {fileID: 2062167957947159092, guid: 48b3261663e361c4ba71bd7918d6b5a3, type: 3}
       propertyPath: m_TagString
@@ -184,6 +184,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2496542851461186087}
     m_Modifications:
+    - target: {fileID: 70663231245960011, guid: 48b3261663e361c4ba71bd7918d6b5a3, type: 3}
+      propertyPath: m_TagString
+      value: Pipes
+      objectReference: {fileID: 0}
+    - target: {fileID: 2062167957947159092, guid: 48b3261663e361c4ba71bd7918d6b5a3, type: 3}
+      propertyPath: m_TagString
+      value: Pipes
+      objectReference: {fileID: 0}
     - target: {fileID: 2224293195947381600, guid: 48b3261663e361c4ba71bd7918d6b5a3, type: 3}
       propertyPath: m_Name
       value: TopPipe

@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "MenuInputs",
+    "maps": [
+        {
+            "name": "MainMenu",
+            "id": "67833928-cb84-408b-aff6-cd59e5539403",
+            "actions": [
+                {
+                    "name": "Jump",
+                    "type": "Button",
+                    "id": "8d2f7802-947a-44a5-9a0e-c9df00cfc9d7",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "90e00ac6-eb51-4782-836c-53b57abb579a",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

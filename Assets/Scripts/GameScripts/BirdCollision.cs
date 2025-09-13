@@ -8,6 +8,10 @@ public class BirdCollision : MonoBehaviour
     public bool IsDead => _isDead;
     private void OnCollisionEnter(Collision collision)
     {
+        if (collision.gameObject.CompareTag("MenuGround"))
+            return;
+
+        Debug.Log("error");
         Death();
     }
     private void Death()
