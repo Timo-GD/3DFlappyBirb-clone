@@ -24,7 +24,8 @@ public class MenuUI : MonoBehaviour
 
     private void SwitchToGame()
     {
-        SceneManager.LoadScene(SceneManager.GetSceneByBuildIndex(0).name);
+        // Debug.Log(SceneManager.GetSceneByBuildIndex(0).name);
+        SceneManager.LoadScene("Game");
     }
 
     private void QuitGame()
