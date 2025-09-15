@@ -17,26 +17,39 @@ public class BirdMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (!GameManager.Instance.IsPlayable)
+        {
+            GetComponent<PlayerInput>().enabled = false;
+            PassiveJump();
+        }
+        else
+        {
+            GetComponent<PlayerInput>().enabled = true;
+        }
         Tilt();
+        _rb.AddForce(Physics.gravity);
     }
 
     private void Tilt()
     {
-        if (GetComponent<BirdCollision>().IsDead)
-            return;
         float tiltAroundZ = 0;
-        _rb.AddForce(Physics.gravity);
         tiltAroundZ += _rb.linearVelocity.y * _tiltAmount;
         Quaternion tilt = Quaternion.Euler(0, 0, tiltAroundZ);
         transform.rotation = tilt;
     }
+    private void PassiveJump()
+    {
+        Debug.Log("Velocity: " + _rb.linearVelocity);
+        Debug.Log("Position: " + _rb.transform.position);
+        if (_rb.linearVelocity.y < -6 && _rb.transform.position.y < 1)
+            _rb.linearVelocity = Vector3.up * _jumpForce;
+
+    }
 
     private void OnJump()
     {
-        if (GetComponent<BirdCollision>().IsDead)
-            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-        else
-            _rb.linearVelocity = Vector3.up * _jumpForce;
+
+        _rb.linearVelocity = Vector3.up * _jumpForce;
     }
 
     private void OnMove(InputValue value)
