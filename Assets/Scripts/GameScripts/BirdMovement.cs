@@ -5,7 +5,6 @@ public class BirdMovement : MonoBehaviour
     [SerializeField] private float _jumpForce;
     [SerializeField] private float _tiltAmount;
     private Rigidbody _rb;
-
     private void Awake()
     {
         _rb = GetComponent<Rigidbody>();
@@ -13,7 +12,7 @@ public class BirdMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if(!GameManager.Instance.IsPlayable)
+        if(!GameManager.Instance.IsPlayable && !BirdCollision.Instance.IsDead)
             PassiveJumping();
         Tilt();
         _rb.AddForce(Physics.gravity);
@@ -28,8 +27,6 @@ public class BirdMovement : MonoBehaviour
     }
     private void PassiveJumping()
     {
-        // Debug.Log("Velocity: " + _rb.linearVelocity);
-        // Debug.Log("Position: " + _rb.transform.position);
         if (_rb.linearVelocity.y < -6 && _rb.transform.position.y < 1)
             _rb.linearVelocity = Vector3.up * _jumpForce;
     }
