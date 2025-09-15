@@ -2,8 +2,8 @@
     font-size: 50px;
     -unity-font-definition: url("project://database/Assets/UI/Fonts/8bitOperatorPlus-Regular.ttf?fileID=12800000&guid=17039e5e7d980ab4baa6ba9818e3275d&type=3#8bitOperatorPlus-Regular");
     -unity-font-style: bold;
-    left: auto;
-    top: auto;
+    left: 88%;
+    top: -5%;
     border-top-width: 15px;
     border-right-width: 15px;
     border-bottom-width: 15px;
