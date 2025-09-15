@@ -11,14 +11,7 @@ public class PipeGenerator : MonoBehaviour
     private void Start()
     {
         _instance = this;
-        GeneratePipe(3);
-        MoveGenerator();
-    }
-    private void MoveGenerator()
-    {
-        Vector3 position = transform.position;
-        position.x = 35;
-        transform.position = position;
+        // GeneratePipe(3);
     }
     public void GeneratePipe(int amount)
     {

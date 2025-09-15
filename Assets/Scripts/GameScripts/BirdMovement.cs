@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 public class BirdMovement : MonoBehaviour
 {
     [SerializeField] private float _jumpForce;
@@ -27,21 +28,24 @@ public class BirdMovement : MonoBehaviour
     }
     private void PassiveJumping()
     {
-        if (_rb.linearVelocity.y < -6 && _rb.transform.position.y < 1)
+        if (_rb.linearVelocity.y < -6 && _rb.transform.position.y < 0f)
             _rb.linearVelocity = Vector3.up * _jumpForce;
     }
 
     private void OnJump()
     {
-        Debug.Log("Playable");
         if (!GameManager.Instance.IsPlayable)
-            return;
+            GameManager.Instance.UpdateGameState(true);
+            
+        if (BirdCollision.Instance.IsDead)
+            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+
         _rb.linearVelocity = Vector3.up * _jumpForce;
     }
 
     private void OnMove(InputValue value)
     {
-        if (!GameManager.Instance.IsPlayable)
+        if (BirdCollision.Instance.IsDead || !GameManager.Instance.IsPlayable)
             return;
         Vector2 MoveVector = value.Get<Vector2>();
         Vector3 position = transform.localPosition;
