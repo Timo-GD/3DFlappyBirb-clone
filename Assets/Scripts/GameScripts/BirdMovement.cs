@@ -1,9 +1,5 @@
 using UnityEngine;
-using UnityEngine.Animations;
-using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
-using UnityEngine.SceneManagement;
-
 public class BirdMovement : MonoBehaviour
 {
     [SerializeField] private float _jumpForce;
@@ -17,15 +13,8 @@ public class BirdMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (!GameManager.Instance.IsPlayable)
-        {
-            GetComponent<PlayerInput>().enabled = false;
-            PassiveJump();
-        }
-        else
-        {
-            GetComponent<PlayerInput>().enabled = true;
-        }
+        if(!GameManager.Instance.IsPlayable)
+            PassiveJumping();
         Tilt();
         _rb.AddForce(Physics.gravity);
     }
@@ -37,23 +26,26 @@ public class BirdMovement : MonoBehaviour
         Quaternion tilt = Quaternion.Euler(0, 0, tiltAroundZ);
         transform.rotation = tilt;
     }
-    private void PassiveJump()
+    private void PassiveJumping()
     {
-        Debug.Log("Velocity: " + _rb.linearVelocity);
-        Debug.Log("Position: " + _rb.transform.position);
+        // Debug.Log("Velocity: " + _rb.linearVelocity);
+        // Debug.Log("Position: " + _rb.transform.position);
         if (_rb.linearVelocity.y < -6 && _rb.transform.position.y < 1)
             _rb.linearVelocity = Vector3.up * _jumpForce;
-
     }
 
     private void OnJump()
     {
-
+        Debug.Log("Playable");
+        if (!GameManager.Instance.IsPlayable)
+            return;
         _rb.linearVelocity = Vector3.up * _jumpForce;
     }
 
     private void OnMove(InputValue value)
     {
+        if (!GameManager.Instance.IsPlayable)
+            return;
         Vector2 MoveVector = value.Get<Vector2>();
         Vector3 position = transform.localPosition;
         if (MoveVector.x == -1 && transform.localPosition.z < 3)

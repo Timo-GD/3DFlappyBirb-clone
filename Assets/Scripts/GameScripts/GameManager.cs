@@ -15,9 +15,10 @@ public class GameManager : MonoBehaviour
     }
     private void OnSpace()
     {
-        if(BirdCollision.Instance.IsDead)
+        if (BirdCollision.Instance.IsDead)
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         _isPlayable = true;
+        Debug.Log("IsPlayable: " + _isPlayable);
     }
     public void UpdateGameState(bool GameState)
     {

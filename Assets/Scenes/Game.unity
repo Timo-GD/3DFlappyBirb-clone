@@ -1163,7 +1163,7 @@ MonoBehaviour:
   m_ActionEvents: []
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
-  m_DefaultActionMap: 1e49efa6-606b-4f67-b281-57718febc2ed
+  m_DefaultActionMap: GameManager
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
 --- !u!114 &1434934621
@@ -1823,6 +1823,14 @@ PrefabInstance:
       propertyPath: _uiDoc
       value: 
       objectReference: {fileID: 303539653}
+    - target: {fileID: 6697344017282219048, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6697344017282219048, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
+      propertyPath: m_DefaultActionMap
+      value: Player
+      objectReference: {fileID: 0}
     - target: {fileID: 7029861927757059382, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
       propertyPath: m_Name
       value: Bird
