@@ -1,0 +1,23 @@
+.label {
+    font-size: 50px;
+    -unity-font-definition: url("project://database/Assets/UI/Fonts/8bitOperatorPlus-Regular.ttf?fileID=12800000&guid=17039e5e7d980ab4baa6ba9818e3275d&type=3#8bitOperatorPlus-Regular");
+    -unity-font-style: bold;
+    left: auto;
+    top: auto;
+    border-top-width: 15px;
+    border-right-width: 15px;
+    border-bottom-width: 15px;
+    border-left-width: 15px;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
+    background-color: rgb(255, 255, 255);
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+}

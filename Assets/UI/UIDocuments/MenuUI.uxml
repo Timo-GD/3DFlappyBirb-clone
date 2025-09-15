@@ -1,0 +1,6 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/USSFiles/MainMenuUSS.uss?fileID=7433441132597879392&amp;guid=b8f3c24e821e88949be7dcb91b46b151&amp;type=3#MainMenuUSS" />
+    <ui:Button text="Play" name="PlayButton" class="Button button" style="top: 55%;" />
+    <ui:Button text="Exit" name="ExitButton" class="Button button" style="padding-right: 140px;" />
+    <ui:Label text="Flappy Birb" name="Titel" class="Label MainLabel mainlabel" />
+</ui:UXML>
