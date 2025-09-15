@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
@@ -13,12 +14,11 @@ public class GameManager : MonoBehaviour
         _instance = this;
         _isPlayable = false;
     }
-    private void OnSpace()
+    private void OnJump()
     {
         if (BirdCollision.Instance.IsDead)
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         _isPlayable = true;
-        Debug.Log("IsPlayable: " + _isPlayable);
     }
     public void UpdateGameState(bool GameState)
     {
