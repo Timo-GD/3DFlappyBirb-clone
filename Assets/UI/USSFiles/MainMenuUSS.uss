@@ -57,3 +57,12 @@
 .button:hover {
     scale: 0.9 0.9;
 }
+
+.container {
+    transition-duration: 5s;
+}
+
+.container:focus {
+    width: 1920px;
+    height: 1080px;
+}
