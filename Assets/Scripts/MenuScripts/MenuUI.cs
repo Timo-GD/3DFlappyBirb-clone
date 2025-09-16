@@ -7,20 +7,25 @@ public class MenuUI : MonoBehaviour
     private UIDocument _uiD;
     private Button _playButton;
     private Button _exitButton;
+    private Button _challengeButton;
     private VisualElement _challengeMenu;
+
+    private static MenuUI _instance;
+    public static MenuUI Instance => _instance;
 
     private void Awake()
     {
         _uiD = GetComponent<UIDocument>();
-        _challengeMenu = _uiD.rootVisualElement.Q<VisualElement>();
+        _challengeButton = _uiD.rootVisualElement.Q<Button>("ChallengesButton");
         _playButton = _uiD.rootVisualElement.Q<Button>("PlayButton");
         _exitButton = _uiD.rootVisualElement.Q<Button>("ExitButton");
     }
 
     private void Start()
     {
-        _challengeMenu.Focus();
+        _instance = this;
         _playButton.clicked += SwitchToGame;
+        _challengeButton.clicked += SwitchToChallenge;
         _exitButton.clicked += QuitGame;
     }
 
@@ -28,9 +33,20 @@ public class MenuUI : MonoBehaviour
     {
         SceneManager.LoadScene("Game");
     }
+    private void SwitchToChallenge()
+    {
+        ChallengeUI.Instance.EnableUI();
+        _uiD.enabled = false;
+    }
 
     private void QuitGame()
     {
         Application.Quit();
+    }
+
+    public void EnableUI()
+    {
+        Debug.Log("Switched");
+        _uiD.enabled = true;
     }
 }

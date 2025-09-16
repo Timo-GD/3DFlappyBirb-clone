@@ -2,7 +2,7 @@
     <Style src="project://database/Assets/UI/USSFiles/MainMenuUSS.uss?fileID=7433441132597879392&amp;guid=b8f3c24e821e88949be7dcb91b46b151&amp;type=3#MainMenuUSS" />
     <ui:VisualElement name="Background" class="fullvisualcontainer" />
     <ui:Label text="Challenges" name="Challenges" class="mainlabel" style="-unity-font-definition: url(&quot;project://database/Assets/UI/Fonts/8bitOperatorPlus-Bold.ttf?fileID=12800000&amp;guid=29a4936a24ae99849a180973361ac398&amp;type=3#8bitOperatorPlus-Bold&quot;); -unity-font-style: bold; font-size: 100px; top: 15px; background-color: rgba(255, 255, 255, 0.39); color: rgb(0, 0, 0); -unity-background-image-tint-color: rgb(255, 255, 255); position: relative;" />
-    <ui:Button text="Exit" name="ExitButton" class="button" style="position: relative; top: 65%; left: -20px; width: 20%; height: 12%;" />
+    <ui:Button text="Return" name="ReturnButton" class="button" style="position: relative; top: 65%; left: 0; width: 20%; height: 12%;" />
     <ui:Label text="Reach distance 500 with a score of 0" name="ChallengeOne" class="challengelabel" />
     <ui:Label text="Reach score 10 before distance 300" name="ChallengeTwo" class="challengelabel" />
     <ui:Label text="Reach score 50" name="ChallengeThree" class="challengelabel" />
