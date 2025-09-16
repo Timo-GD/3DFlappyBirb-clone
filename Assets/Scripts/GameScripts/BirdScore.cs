@@ -29,7 +29,6 @@ public class BirdScore : MonoBehaviour
         _elapsedTime += Time.deltaTime;
         _distance = Mathf.FloorToInt(_elapsedTime * 5);
         _distanceLabel.text = "Distance: " + _distance;
-        Debug.Log(_distance);
     }
     public void UpdateScore()
     {
