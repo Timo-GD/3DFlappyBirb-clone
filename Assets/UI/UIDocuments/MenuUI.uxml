@@ -6,5 +6,4 @@
         <ui:Label text="Flappy Birb" name="Titel" class="Label MainLabel mainlabel" style="top: 5%;" />
         <ui:Button text="Challenges" name="ChallengesButton" class="button" style="top: 65%; position: absolute; left: -30px; padding-right: 10px; padding-left: 20px;" />
     </ui:VisualElement>
-    <ui:VisualElement name="ChallengeMenu" class="container" style="background-color: rgb(0, 0, 0);" />
 </ui:UXML>

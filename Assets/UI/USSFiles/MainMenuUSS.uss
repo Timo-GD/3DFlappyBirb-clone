@@ -56,13 +56,37 @@
 
 .button:hover {
     scale: 0.9 0.9;
+    background-color: rgb(176, 176, 176);
+    border-left-color: rgb(176, 176, 176);
+    border-right-color: rgb(176, 176, 176);
+    border-top-color: rgb(176, 176, 176);
+    border-bottom-color: rgb(176, 176, 176);
 }
 
-.container {
-    transition-duration: 5s;
+.challengelabel {
+    align-self: center;
+    top: -11%;
+    -unity-font-definition: url("project://database/Assets/UI/Fonts/8bitOperatorPlus-Bold.ttf?fileID=12800000&guid=29a4936a24ae99849a180973361ac398&type=3#8bitOperatorPlus-Bold");
+    font-size: 70px;
+    -unity-font-style: normal;
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
+    background-color: rgb(255, 255, 255);
+    border-top-width: 15px;
+    border-right-width: 15px;
+    border-bottom-width: 15px;
+    border-left-width: 15px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 30px;
 }
 
-.container:focus {
-    width: 1920px;
-    height: 1080px;
+.fullvisualcontainer {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
 }
