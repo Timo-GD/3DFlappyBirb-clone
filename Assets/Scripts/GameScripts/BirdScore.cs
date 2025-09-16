@@ -8,6 +8,8 @@ public class BirdScore : MonoBehaviour
     public static BirdScore Instance => _instance;
     private Label _scoreLabel;
     private Label _distanceLabel;
+    private Label _highScore;
+    private Label _furthests;
     private float _elapsedTime;
     private int _score;
     private int _distance;
@@ -15,12 +17,18 @@ public class BirdScore : MonoBehaviour
     {
         _scoreLabel = _uiDoc.rootVisualElement.Q<Label>("ScoreLabel");
         _distanceLabel = _uiDoc.rootVisualElement.Q<Label>("DistanceLabel");
+        _highScore = _uiDoc.rootVisualElement.Q<Label>("HighScore");
+        _furthests = _uiDoc.rootVisualElement.Q<Label>("FurthestsDistance");
     }
     private void Start()
     {
         _score = 0;
         _distance = 0;
         _instance = this;
+        if (PlayerPrefs.GetInt("Highscore") != null)
+            UpdateHighScore();
+        if (PlayerPrefs.GetInt("FurthestDistance") != null)
+            UpdateFarthestDistance();
     }
     private void FixedUpdate()
     {
@@ -37,12 +45,14 @@ public class BirdScore : MonoBehaviour
     }
     public void UpdateHighScore()
     {
-        if(_distance > PlayerPrefs.GetInt("Highscore"))
+        if (_distance > PlayerPrefs.GetInt("Highscore"))
             PlayerPrefs.SetInt("Highscore", _score);
+        _highScore.text = "HighScore: " + PlayerPrefs.GetInt("Highscore");
     }
     public void UpdateFarthestDistance()
     {
-        if(_distance > PlayerPrefs.GetInt("FarthestDistance"))
-            PlayerPrefs.SetInt("FarthestDistance", _distance);
+        if (_distance > PlayerPrefs.GetInt("FurthestDistance"))
+            PlayerPrefs.SetInt("FurthestDistance", _distance);
+        _furthests.text = "Furthests: " + PlayerPrefs.GetInt("FurthestDistance");
     }
 }
