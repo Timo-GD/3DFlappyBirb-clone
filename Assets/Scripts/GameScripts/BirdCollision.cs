@@ -25,7 +25,8 @@ public class BirdCollision : MonoBehaviour
 
         GameUI.Instance.EnableRestartText();
         _isDead = true;
-        // GameManager.Instance.UpdateGameState(false);
+        BirdScore.Instance.UpdateFarthestDistance();
+        BirdScore.Instance.UpdateHighScore();
     }
     IEnumerator waiter()
     {
