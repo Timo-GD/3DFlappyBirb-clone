@@ -19,7 +19,7 @@ public class ChallengeChecker : MonoBehaviour
                     PlayerPrefs.SetInt("ChallengeOne", 1);
                 break;
             case 2:
-                if (BirdScore.Instance.Distance <= 300 && BirdScore.Instance.Score >= 10 && PlayerPrefs.GetInt("ChallengeTwo") != 1)
+                if (BirdScore.Instance.Distance <= 200 && BirdScore.Instance.Score >= 10 && PlayerPrefs.GetInt("ChallengeTwo") != 1)
                     PlayerPrefs.SetInt("ChallengeTwo", 1);
                 break;
             case 3:
