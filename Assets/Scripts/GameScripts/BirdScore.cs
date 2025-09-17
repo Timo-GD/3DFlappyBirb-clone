@@ -3,7 +3,8 @@ using UnityEngine.UIElements;
 
 public class BirdScore : MonoBehaviour
 {
-    [SerializeField] private UIDocument _uiDoc;
+    [SerializeField] private UIDocument _gameuiDoc;
+    [SerializeField] private UIDocument _restartuiDoc;
     private static BirdScore _instance;
     public static BirdScore Instance => _instance;
     private Label _scoreLabel;
@@ -15,10 +16,10 @@ public class BirdScore : MonoBehaviour
     private int _distance;
     private void Awake()
     {
-        _scoreLabel = _uiDoc.rootVisualElement.Q<Label>("ScoreLabel");
-        _distanceLabel = _uiDoc.rootVisualElement.Q<Label>("DistanceLabel");
-        _highScore = _uiDoc.rootVisualElement.Q<Label>("HighScore");
-        _furthests = _uiDoc.rootVisualElement.Q<Label>("FurthestsDistance");
+        _scoreLabel = _gameuiDoc.rootVisualElement.Q<Label>("ScoreLabel");
+        _distanceLabel = _gameuiDoc.rootVisualElement.Q<Label>("DistanceLabel");
+        _highScore = _restartuiDoc.rootVisualElement.Q<Label>("HighScore");
+        _furthests = _restartuiDoc.rootVisualElement.Q<Label>("FurthestsDistance");
     }
     private void Start()
     {

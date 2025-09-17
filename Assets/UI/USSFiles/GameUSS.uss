@@ -21,3 +21,36 @@
     justify-content: center;
     align-self: flex-start;
 }
+
+.button {
+    -unity-font-definition: url("project://database/Assets/UI/Fonts/8bitOperatorPlus-Bold.ttf?fileID=12800000&guid=29a4936a24ae99849a180973361ac398&type=3#8bitOperatorPlus-Bold");
+    -unity-font-style: bold;
+    font-size: 50px;
+    align-self: center;
+    -unity-text-align: upper-center;
+    top: 30%;
+    background-color: rgb(255, 255, 255);
+    border-top-width: 10px;
+    border-right-width: 10px;
+    border-bottom-width: 10px;
+    border-left-width: 10px;
+    border-left-color: rgba(255, 255, 255, 0);
+    border-right-color: rgba(255, 255, 255, 0);
+    border-top-color: rgba(255, 255, 255, 0);
+    border-bottom-color: rgba(255, 255, 255, 0);
+    border-top-left-radius: 45px;
+    border-top-right-radius: 45px;
+    border-bottom-right-radius: 45px;
+    border-bottom-left-radius: 45px;
+    transition-duration: 0.35s;
+}
+
+.button:hover {
+    scale: 1.1 1.1;
+    -unity-background-image-tint-color: rgb(109, 255, 88);
+    border-left-color: rgb(166, 166, 166);
+    border-right-color: rgb(166, 166, 166);
+    border-top-color: rgb(166, 166, 166);
+    border-bottom-color: rgb(166, 166, 166);
+    background-color: rgb(166, 166, 166);
+}

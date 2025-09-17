@@ -1,20 +1,39 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 
 public class GameUI : MonoBehaviour
 {
     [SerializeField] UIDocument _gameUI;
+    [SerializeField] UIDocument _gameOverUI;
+    private Button _restartButton;
+    private Button _mainMenuButton;
     private static GameUI _instance;
     public static GameUI Instance => _instance;
 
+    private void Awake()
+    {
+        _restartButton = _gameOverUI.rootVisualElement.Q<Button>("RestartButton");
+        _mainMenuButton = _gameOverUI.rootVisualElement.Q<Button>("MainMenuButton");
+    }
     private void Start()
     {
         _instance = this;
-        _gameUI.rootVisualElement.Q<Label>("RestartLabel").text = "";
+        _restartButton.clicked += RestartGame;
+        _mainMenuButton.clicked += ReturnToMainMenu;
+        _gameOverUI.rootVisualElement.visible = false;
+    }
+    private void RestartGame()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+    private void ReturnToMainMenu()
+    {
+        SceneManager.LoadScene("MainMenu");
     }
 
-    public void EnableRestartText()
+    public void SwitchRestartUI(bool state)
     {
-        _gameUI.rootVisualElement.Q<Label>("RestartLabel").text = "Restart";
+        _gameOverUI.rootVisualElement.visible = state;
     }
 }

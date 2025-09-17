@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/USSFiles/GameUSS.uss?fileID=7433441132597879392&amp;guid=ffa9fc4c42dc9ae498720e4d8a8763fc&amp;type=3#GameUSS" />
+    <ui:VisualElement name="RestartUI" style="flex-grow: 1; position: relative;">
+        <ui:Label text="HighScore: 0" name="HighScore" class="label" style="left: 0%; top: 26%; font-size: 45px; background-color: rgb(255, 255, 255); border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255); position: relative; align-self: center;" />
+        <ui:Label text="Furthests: 0" name="FurthestsDistance" class="label" style="top: 27%; left: 0%; position: relative; align-self: center;" />
+        <ui:Button text="Restart" name="RestartButton" class="restartbutton button" style="top: 28%; background-color: rgb(255, 71, 71); border-left-color: rgb(255, 71, 71); border-right-color: rgb(255, 71, 71); border-top-color: rgb(255, 71, 71); border-bottom-color: rgb(255, 71, 71);" />
+        <ui:Button text="Main menu" name="MainMenuButton" class="button" />
+    </ui:VisualElement>
+</ui:UXML>
