@@ -13,7 +13,7 @@ public class BirdMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if(!GameManager.Instance.IsPlayable && !BirdCollision.Instance.IsDead)
+        if (!GameManager.Instance.IsPlayable && !BirdCollision.Instance.IsDead)
             PassiveJumping();
         Tilt();
         _rb.AddForce(Physics.gravity);
@@ -35,10 +35,13 @@ public class BirdMovement : MonoBehaviour
     private void OnJump()
     {
         if (!GameManager.Instance.IsPlayable)
+        {
             GameManager.Instance.UpdateGameState(true);
-            
+            GameUI.Instance.SwitchRestartUI(false);
+        }
+
         if (BirdCollision.Instance.IsDead)
-            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+                SceneManager.LoadScene(SceneManager.GetActiveScene().name);
 
         _rb.linearVelocity = Vector3.up * _jumpForce;
     }
@@ -56,5 +59,11 @@ public class BirdMovement : MonoBehaviour
         else if (MoveVector.y == 1)
             OnJump();
         transform.localPosition = position;
+    }
+
+    private void OnEscape()
+    {
+        if (!GameManager.Instance.IsPlayable)
+            GameUI.Instance.SwitchRestartUI(true);
     }
 }

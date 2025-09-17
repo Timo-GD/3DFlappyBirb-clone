@@ -258,6 +258,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 303539654}
+  - {fileID: 1248997548}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &92075220
@@ -273,6 +274,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _gameUI: {fileID: 303539653}
+  _gameOverUI: {fileID: 1248997549}
 --- !u!1 &102755949
 GameObject:
   m_ObjectHideFlags: 0
@@ -860,6 +862,57 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _pipes: {fileID: 8556182614932913402, guid: 5875f5a33cfcec04b8628cbbda354d78, type: 3}
   _closedPipes: {fileID: 8556182614932913402, guid: 2edfdf90a31ae9444836010ef2922d4c, type: 3}
+--- !u!1 &1248997547
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1248997548}
+  - component: {fileID: 1248997549}
+  m_Layer: 0
+  m_Name: GameOverUI
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1248997548
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1248997547}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 92075219}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1248997549
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1248997547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19102, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_PanelSettings: {fileID: 11400000, guid: caf29746db623a7488fbbc3c8b5d2ec7, type: 2}
+  m_ParentUI: {fileID: 0}
+  sourceAsset: {fileID: 9197481963319205126, guid: cf28c2e9fb465be41b23c998a866054b, type: 3}
+  m_SortingOrder: 0
+  m_WorldSpaceSizeMode: 1
+  m_WorldSpaceWidth: 1920
+  m_WorldSpaceHeight: 1080
 --- !u!1 &1305860180
 GameObject:
   m_ObjectHideFlags: 0
@@ -1795,6 +1848,14 @@ PrefabInstance:
       propertyPath: _uiDoc
       value: 
       objectReference: {fileID: 303539653}
+    - target: {fileID: 6358407462541850662, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
+      propertyPath: _gameuiDoc
+      value: 
+      objectReference: {fileID: 303539653}
+    - target: {fileID: 6358407462541850662, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
+      propertyPath: _restartuiDoc
+      value: 
+      objectReference: {fileID: 1248997549}
     - target: {fileID: 6697344017282219048, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
       propertyPath: m_Enabled
       value: 1

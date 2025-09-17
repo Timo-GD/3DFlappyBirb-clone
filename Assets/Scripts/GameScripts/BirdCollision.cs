@@ -22,14 +22,9 @@ public class BirdCollision : MonoBehaviour
     {
         if (GameObject.FindGameObjectWithTag("ScoreTrigger") != null)
             GameObject.FindGameObjectWithTag("ScoreTrigger").SetActive(false);
-
-        GameUI.Instance.EnableRestartText();
         _isDead = true;
         BirdScore.Instance.UpdateFarthestDistance();
         BirdScore.Instance.UpdateHighScore();
-    }
-    IEnumerator waiter()
-    {
-        yield return new WaitForSeconds(1000);
+        GameUI.Instance.SwitchRestartUI(true);
     }
 }
