@@ -4,6 +4,8 @@ using UnityEngine.InputSystem;
 
 public class BirdCollision : MonoBehaviour
 {
+    [SerializeField] AudioSource _hitPipeAudio;
+    [SerializeField] AudioSource _hitGroundAudio;
     private static BirdCollision _instance;
     public static BirdCollision Instance => _instance;
     private bool _isDead = false;
@@ -16,6 +18,10 @@ public class BirdCollision : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("MenuGround"))
             return;
+        // if (collision.gameObject.CompareTag("Pipes"))
+            _hitPipeAudio.Play();
+        // else
+        //     _hitGroundAudio.Play();
         Death();
     }
     private void Death()

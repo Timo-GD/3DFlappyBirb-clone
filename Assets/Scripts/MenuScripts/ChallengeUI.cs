@@ -4,6 +4,7 @@ using UnityEngine.UIElements;
 public class ChallengeUI : MonoBehaviour
 {
     private UIDocument _uiD;
+    private AudioSource _buttonAudio;
     private Button _returnButton;
     private Label _challengeOne;
     private Label _challengeTwo;
@@ -16,6 +17,7 @@ public class ChallengeUI : MonoBehaviour
     private void Awake()
     {
         _uiD = GetComponent<UIDocument>();
+        _buttonAudio = GetComponent<AudioSource>();
         _returnButton = _uiD.rootVisualElement.Q<Button>("ReturnButton");
         _challengeOne = _uiD.rootVisualElement.Q<Label>("ChallengeOne");
         _challengeTwo = _uiD.rootVisualElement.Q<Label>("ChallengeTwo");
@@ -31,6 +33,7 @@ public class ChallengeUI : MonoBehaviour
     }
     private void SwitchToMenu()
     {
+        _buttonAudio.Play();
         _uiD.rootVisualElement.visible = false;
         MenuUI.Instance.EnableUI();
     }

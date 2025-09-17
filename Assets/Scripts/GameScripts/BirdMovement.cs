@@ -5,6 +5,8 @@ public class BirdMovement : MonoBehaviour
 {
     [SerializeField] private float _jumpForce;
     [SerializeField] private float _tiltAmount;
+    [SerializeField] private AudioSource _moveAudio;
+    [SerializeField] private AudioSource _flapAudio;
     private Rigidbody _rb;
     private void Awake()
     {
@@ -42,7 +44,7 @@ public class BirdMovement : MonoBehaviour
 
         if (BirdCollision.Instance.IsDead)
                 SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-
+        _flapAudio.Play();
         _rb.linearVelocity = Vector3.up * _jumpForce;
     }
 
@@ -53,11 +55,19 @@ public class BirdMovement : MonoBehaviour
         Vector2 MoveVector = value.Get<Vector2>();
         Vector3 position = transform.localPosition;
         if (MoveVector.x == -1 && transform.localPosition.z < 3)
+        {
+            _moveAudio.Play();
             position.z += 3;
+        }
         else if (MoveVector.x == 1 && transform.localPosition.z > -3)
+        {
+            _moveAudio.Play();
             position.z -= 3;
+        }
         else if (MoveVector.y == 1)
+        {
             OnJump();
+        }
         transform.localPosition = position;
     }
 

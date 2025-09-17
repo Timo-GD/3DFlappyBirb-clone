@@ -6,6 +6,7 @@ public class GameUI : MonoBehaviour
 {
     [SerializeField] UIDocument _gameUI;
     [SerializeField] UIDocument _gameOverUI;
+    [SerializeField] AudioSource _buttonSound;
     private Button _restartButton;
     private Button _mainMenuButton;
     private static GameUI _instance;
@@ -25,10 +26,12 @@ public class GameUI : MonoBehaviour
     }
     private void RestartGame()
     {
+        _buttonSound.Play();
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
     private void ReturnToMainMenu()
     {
+        _buttonSound.Play();
         SceneManager.LoadScene("MainMenu");
     }
 

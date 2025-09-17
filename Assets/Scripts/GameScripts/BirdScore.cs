@@ -5,6 +5,7 @@ public class BirdScore : MonoBehaviour
 {
     [SerializeField] private UIDocument _gameuiDoc;
     [SerializeField] private UIDocument _restartuiDoc;
+    [SerializeField] private AudioSource _pointUpAudio;
     private static BirdScore _instance;
     public static BirdScore Instance => _instance;
     private Label _scoreLabel;
@@ -46,11 +47,12 @@ public class BirdScore : MonoBehaviour
     {
         _score++;
         _scoreLabel.text = "Score: " + _score;
+        _pointUpAudio.Play();
         ChallengeChecker.Instance.CheckChallenge(2);
     }
     public void UpdateHighScore()
     {
-        if (_distance > PlayerPrefs.GetInt("Highscore"))
+        if (_score > PlayerPrefs.GetInt("Highscore"))
             PlayerPrefs.SetInt("Highscore", _score);
         _highScore.text = "HighScore: " + PlayerPrefs.GetInt("Highscore");
         ChallengeChecker.Instance.CheckChallenge(3);
