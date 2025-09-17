@@ -27,6 +27,7 @@ public class ChallengeUI : MonoBehaviour
         _instance = this;
         _uiD.rootVisualElement.visible = false;
         _returnButton.clicked += SwitchToMenu;
+        CheckChallenges();
     }
     private void SwitchToMenu()
     {
@@ -35,7 +36,14 @@ public class ChallengeUI : MonoBehaviour
     }
     private void CheckChallenges()
     {
-        return;
+        if (PlayerPrefs.GetInt("ChallengeOne") == 1)
+            _challengeOne.style.color = Color.green;
+        if (PlayerPrefs.GetInt("ChallengeTwo") == 1)
+            _challengeTwo.style.color = Color.green;
+        if (PlayerPrefs.GetInt("ChallengeThree") == 1)
+            _challengeThree.style.color = Color.green;
+        if (PlayerPrefs.GetInt("ChallengeFour") == 1)
+            _challengeFour.style.color = Color.green;
     }
 
     public void EnableUI()

@@ -61,6 +61,5 @@ public class BirdScore : MonoBehaviour
             PlayerPrefs.SetInt("FurthestDistance", _distance);
         _furthests.text = "Furthests: " + PlayerPrefs.GetInt("FurthestDistance");
         ChallengeChecker.Instance.CheckChallenge(4);
-
     }
 }
