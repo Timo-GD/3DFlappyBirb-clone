@@ -4,6 +4,7 @@
         <ui:Label text="HighScore: 0" name="HighScore" class="label" style="left: 0%; top: 26%; font-size: 45px; background-color: rgb(255, 255, 255); border-left-color: rgb(255, 255, 255); border-right-color: rgb(255, 255, 255); border-top-color: rgb(255, 255, 255); border-bottom-color: rgb(255, 255, 255); position: relative; align-self: center;" />
         <ui:Label text="Furthests: 0" name="FurthestsDistance" class="label" style="top: 27%; left: 0%; position: relative; align-self: center;" />
         <ui:Button text="Restart" name="RestartButton" class="restartbutton button" style="top: 28%; background-color: rgb(255, 71, 71); border-left-color: rgb(255, 71, 71); border-right-color: rgb(255, 71, 71); border-top-color: rgb(255, 71, 71); border-bottom-color: rgb(255, 71, 71);" />
+        <ui:Button text="Mute" name="MuteButton" class="button" style="top: 29%; width: 350px;" />
         <ui:Button text="Main menu" name="MainMenuButton" class="button" />
     </ui:VisualElement>
 </ui:UXML>

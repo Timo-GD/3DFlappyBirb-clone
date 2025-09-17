@@ -54,3 +54,70 @@
     border-bottom-color: rgb(166, 166, 166);
     background-color: rgb(166, 166, 166);
 }
+
+.audioslider {
+    align-self: center;
+    top: 29%;
+    background-color: rgb(255, 255, 255);
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
+    border-top-width: 10px;
+    border-right-width: 10px;
+    border-bottom-width: 10px;
+    border-left-width: 10px;
+    border-top-left-radius: 45px;
+    border-top-right-radius: 45px;
+    border-bottom-right-radius: 45px;
+    border-bottom-left-radius: 45px;
+    font-size: 50px;
+    -unity-font-definition: url("project://database/Assets/UI/Fonts/8bitOperatorPlus-Bold.ttf?fileID=12800000&guid=29a4936a24ae99849a180973361ac398&type=3#8bitOperatorPlus-Bold");
+    -unity-font-style: bold;
+    padding-right: 80px;
+    padding-left: 80px;
+}
+
+#AudioSlider #unity-dragger {
+    top: 45px;
+    height: 30px;
+    width: 15px;
+    background-color: rgb(255, 255, 255);
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    border-bottom-left-radius: 3px;
+}
+
+#AudioSlider #unity-tracker {
+    background-color: rgb(0, 0, 0);
+    height: 20px;
+    top: 40px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+#AudioSlider #unity-drag-container {
+    background-color: rgb(209, 209, 209);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-right-width: 10px;
+    border-left-width: 10px;
+    width: auto;
+}
