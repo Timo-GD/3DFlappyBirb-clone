@@ -25,13 +25,13 @@ public class ChallengeUI : MonoBehaviour
     private void Start()
     {
         _instance = this;
-        _uiD.enabled = false;
+        _uiD.rootVisualElement.visible = false;
         _returnButton.clicked += SwitchToMenu;
     }
     private void SwitchToMenu()
     {
+        _uiD.rootVisualElement.visible = false;
         MenuUI.Instance.EnableUI();
-        _uiD.enabled = false;
     }
     private void CheckChallenges()
     {
@@ -40,7 +40,7 @@ public class ChallengeUI : MonoBehaviour
 
     public void EnableUI()
     {
-        _uiD.enabled = true;
+        _uiD.rootVisualElement.visible = true;
         CheckChallenges();
     }
 }

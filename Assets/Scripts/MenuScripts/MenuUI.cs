@@ -35,8 +35,8 @@ public class MenuUI : MonoBehaviour
     }
     private void SwitchToChallenge()
     {
+        _uiD.rootVisualElement.visible = false;
         ChallengeUI.Instance.EnableUI();
-        _uiD.enabled = false;
     }
 
     private void QuitGame()
@@ -46,7 +46,6 @@ public class MenuUI : MonoBehaviour
 
     public void EnableUI()
     {
-        Debug.Log("Switched");
-        _uiD.enabled = true;
+        _uiD.rootVisualElement.visible = true;
     }
 }
