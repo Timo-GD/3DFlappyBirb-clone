@@ -24,7 +24,7 @@ public class BirdCollision : MonoBehaviour
     {
         if (_shakeTime > 0)
         {
-            _camera.transform.localPosition = new Vector3(_camera.transform.localPosition.x, Random.insideUnitSphere.y * _shakeAmount, Random.insideUnitSphere.z * _shakeAmount);
+            _camera.transform.localPosition = new Vector3(_camera.transform.localPosition.x, Random.Range(1, 1.1f), Random.insideUnitSphere.z * _shakeAmount);
             _shakeTime -= Time.deltaTime * _decreaseFactor;
         }
         else
@@ -39,7 +39,7 @@ public class BirdCollision : MonoBehaviour
             return;
         _hitPipeAudio.Play();
         Death();
-        _shakeTime = 0.2f;
+        _shakeTime = 0.5f;
     }
     private void Death()
     {
