@@ -907,7 +907,7 @@ Transform:
   m_GameObject: {fileID: 885335706}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2637,6 +2637,10 @@ PrefabInstance:
       propertyPath: _moveAudio
       value: 
       objectReference: {fileID: 1936505268}
+    - target: {fileID: 2371304341751381290, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
+      propertyPath: _tiltAmount
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 6358407462541850662, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
       propertyPath: _uiDoc
       value: 
@@ -2725,9 +2729,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9192382360822943652, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 13400000, guid: 931687bbed62255419be2a64a42c4f59, type: 2}
     - target: {fileID: 9222649011509460357, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
       propertyPath: m_Constraints
-      value: 10
+      value: 8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
