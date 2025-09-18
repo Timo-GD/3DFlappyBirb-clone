@@ -5,8 +5,8 @@
         <ui:Label text="Challenges" name="Challenges" class="mainlabel" style="-unity-font-definition: url(&quot;project://database/Assets/UI/Fonts/8bitOperatorPlus-Bold.ttf?fileID=12800000&amp;guid=29a4936a24ae99849a180973361ac398&amp;type=3#8bitOperatorPlus-Bold&quot;); -unity-font-style: bold; font-size: 100px; top: 15px; background-color: rgba(255, 255, 255, 0.39); color: rgb(0, 0, 0); -unity-background-image-tint-color: rgb(255, 255, 255); position: relative;" />
         <ui:Button text="Return" name="ReturnButton" class="button" style="position: relative; top: 65%; left: 0; width: 20%; height: 12%;" />
         <ui:Label text="Reach distance 500 with a score of 0" name="ChallengeOne" class="challengelabel" />
-        <ui:Label text="Reach score 10 before distance 200" name="ChallengeTwo" class="challengelabel" />
         <ui:Label text="Reach score 50" name="ChallengeThree" class="challengelabel" />
         <ui:Label text="Reach distance 1000" name="ChallengeFour" class="challengelabel" />
+        <ui:Label text="Reach score 10 before distance 200" name="ChallengeTwo" class="challengelabel" style="opacity: 0;" />
     </ui:VisualElement>
 </ui:UXML>
