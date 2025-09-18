@@ -51,7 +51,7 @@ public class BirdMovement : MonoBehaviour
 
     private void OnMove(InputValue value)
     {
-        if (BirdCollision.Instance.IsDead || !GameManager.Instance.IsPlayable)
+        if (BirdCollision.Instance.IsDead)
             return;
         Vector2 MoveVector = value.Get<Vector2>();
         Vector3 position = transform.localPosition;
