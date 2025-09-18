@@ -22,9 +22,9 @@ public class GameManager : MonoBehaviour
         _isPlayable = GameState;
         if (GameState)
         {
-            _middlePipeGenerator.GeneratePipe(3);
+            // _middlePipeGenerator.GeneratePipe(3);
             _leftPipeGenerator.GeneratePipe(3);
-            _rightPipeGenerator.GeneratePipe(3);
+            // _rightPipeGenerator.GeneratePipe(3);
         }
     }
 }
