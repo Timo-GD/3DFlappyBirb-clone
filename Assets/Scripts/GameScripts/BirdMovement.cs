@@ -45,7 +45,8 @@ public class BirdMovement : MonoBehaviour
         if (BirdCollision.Instance.IsDead)
                 SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         _flapAudio.Play();
-        _rb.linearVelocity = Vector3.up * _jumpForce;
+        _rb.linearVelocity = Vector3.zero;
+        _rb.AddForce(Vector3.up * _jumpForce, ForceMode.Impulse);
     }
 
     private void OnMove(InputValue value)
