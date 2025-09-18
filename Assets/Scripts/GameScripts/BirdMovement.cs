@@ -5,6 +5,7 @@ public class BirdMovement : MonoBehaviour
 {
     [SerializeField] private float _jumpForce;
     [SerializeField] private float _tiltAmount;
+    [SerializeField] private float _moveSpeed;
     [SerializeField] private AudioSource _moveAudio;
     [SerializeField] private AudioSource _flapAudio;
     private Rigidbody _rb;
@@ -45,7 +46,7 @@ public class BirdMovement : MonoBehaviour
         if (BirdCollision.Instance.IsDead)
                 SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         _flapAudio.Play();
-        _rb.linearVelocity = Vector3.zero;
+        _rb.linearVelocity = new Vector3(_rb.linearVelocity.x, 0, _rb.linearVelocity.z);
         _rb.AddForce(Vector3.up * _jumpForce, ForceMode.Impulse);
     }
 
@@ -58,17 +59,23 @@ public class BirdMovement : MonoBehaviour
         if (MoveVector.x == -1 && transform.localPosition.z < 3)
         {
             _moveAudio.Play();
-            position.z += 3;
+            _rb.linearVelocity = new Vector3(_rb.linearVelocity.x, _rb.linearVelocity.y, 0);
+            _rb.AddForce(new Vector3(0, 0, 1) * _moveSpeed);
+            // position.z += 3;
         }
         else if (MoveVector.x == 1 && transform.localPosition.z > -3)
         {
             _moveAudio.Play();
-            position.z -= 3;
+            _rb.linearVelocity = new Vector3(_rb.linearVelocity.x, _rb.linearVelocity.y, 0);
+            _rb.AddForce(new Vector3(0, 0, -1) * _moveSpeed);
+            // position.z -= 3;
         }
         else if (MoveVector.y == 1)
         {
             OnJump();
         }
+        _rb.linearVelocity = new Vector3(_rb.linearVelocity.x, _rb.linearVelocity.y, 0);
+
         transform.localPosition = position;
     }
 
