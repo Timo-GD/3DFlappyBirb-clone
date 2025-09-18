@@ -2247,6 +2247,28 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!95 &1936505271
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1936505258}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: dccf132dc418dd148b41d65cc2f97dbf, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1953596624
 GameObject:
   m_ObjectHideFlags: 0
@@ -2714,6 +2736,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7029861927757059382, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1936505270}
+    - targetCorrespondingSourceObject: {fileID: 7029861927757059382, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1936505271}
   m_SourcePrefab: {fileID: 100100000, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
 --- !u!1001 &7908070606444802850
 PrefabInstance:
