@@ -46,6 +46,7 @@ public class BirdCollision : MonoBehaviour
         if (GameObject.FindGameObjectWithTag("ScoreTrigger") != null)
             GameObject.FindGameObjectWithTag("ScoreTrigger").SetActive(false);
         _isDead = true;
+        GetComponent<Animator>().enabled = false;
         BirdScore.Instance.UpdateFarthestDistance();
         BirdScore.Instance.UpdateHighScore();
         GameUI.Instance.SwitchRestartUI(true);
