@@ -4,8 +4,13 @@ using UnityEngine.InputSystem;
 
 public class BirdCollision : MonoBehaviour
 {
-    [SerializeField] AudioSource _hitPipeAudio;
-    [SerializeField] AudioSource _hitGroundAudio;
+    [SerializeField] private AudioSource _hitPipeAudio;
+    [SerializeField] private AudioSource _hitGroundAudio;
+    [SerializeField] private Camera _camera;
+    [SerializeField] private float _shakeAmount;
+    [SerializeField] private float _decreaseFactor;
+    private float _shakeTime;
+    private Vector3 _cameraPosition;
     private static BirdCollision _instance;
     public static BirdCollision Instance => _instance;
     private bool _isDead = false;
@@ -13,16 +18,28 @@ public class BirdCollision : MonoBehaviour
     private void Start()
     {
         _instance = this;
+        _cameraPosition = _camera.transform.localPosition;
+    }
+    private void Update()
+    {
+        if (_shakeTime > 0)
+        {
+            _camera.transform.localPosition = new Vector3(_camera.transform.localPosition.x, Random.insideUnitSphere.y * _shakeAmount, Random.insideUnitSphere.z * _shakeAmount);
+            _shakeTime -= Time.deltaTime * _decreaseFactor;
+        }
+        else
+        {
+            _camera.transform.localPosition = _cameraPosition;
+            _shakeTime = 0;
+        }
     }
     private void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.CompareTag("MenuGround"))
             return;
-        // if (collision.gameObject.CompareTag("Pipes"))
-            _hitPipeAudio.Play();
-        // else
-        //     _hitGroundAudio.Play();
+        _hitPipeAudio.Play();
         Death();
+        _shakeTime = 0.2f;
     }
     private void Death()
     {
@@ -33,4 +50,5 @@ public class BirdCollision : MonoBehaviour
         BirdScore.Instance.UpdateHighScore();
         GameUI.Instance.SwitchRestartUI(true);
     }
+
 }

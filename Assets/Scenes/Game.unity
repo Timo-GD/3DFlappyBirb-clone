@@ -2662,9 +2662,21 @@ PrefabInstance:
       value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 7005687112912901052, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
+      propertyPath: _camera
+      value: 
+      objectReference: {fileID: 1305860182}
+    - target: {fileID: 7005687112912901052, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
+      propertyPath: _shakeAmount
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7005687112912901052, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
       propertyPath: _hitPipeAudio
       value: 
       objectReference: {fileID: 1936505259}
+    - target: {fileID: 7005687112912901052, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
+      propertyPath: _decreaseFactor
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7005687112912901052, guid: 1dff577b57932344dab7175c4022cacf, type: 3}
       propertyPath: _hitGroundAudio
       value: 
