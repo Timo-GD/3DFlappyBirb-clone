@@ -29,10 +29,8 @@ public class BirdScore : MonoBehaviour
         _score = 0;
         _distance = 0;
         _instance = this;
-        if (PlayerPrefs.GetInt("Highscore") != null)
-            UpdateHighScore();
-        if (PlayerPrefs.GetInt("FurthestDistance") != null)
-            UpdateFarthestDistance();
+        UpdateHighScore();
+        UpdateFarthestDistance();
     }
     private void FixedUpdate()
     {
